@@ -1,0 +1,334 @@
+{
+  "don_vi_bao_gia": {
+    "ten": "Công ty TNHH Anh Lập Trình",
+    "dia_chi": "Thông tin demo dùng cho lớp học",
+    "nguoi_lap": "Nguyễn Hoàng Anh"
+  },
+  "dinh_muc": [
+    {
+      "ma": "DM01",
+      "nhom": "Tư vấn",
+      "hang_muc": "Khảo sát yêu cầu và quy trình",
+      "don_vi_tinh": "Gói",
+      "gia_co_ban": 3000000,
+      "gia_tieu_chuan": 8000000,
+      "gia_nang_cao": 18000000,
+      "mo_ta": "Ghi nhận phạm vi MVP, luồng nghiệp vụ chính và dữ liệu đầu vào/đầu ra.",
+      "goi_y": "Dùng cho dự án mới, cần nắm phạm vi ban đầu."
+    },
+    {
+      "ma": "DM02",
+      "nhom": "Tư vấn",
+      "hang_muc": "Tài liệu đặc tả chức năng",
+      "don_vi_tinh": "Gói",
+      "gia_co_ban": 6000000,
+      "gia_tieu_chuan": 15000000,
+      "gia_nang_cao": 35000000,
+      "mo_ta": "Mô tả user story, luồng xử lý, dữ liệu và tiêu chí nghiệm thu.",
+      "goi_y": "Dùng khi cần thống nhất tính năng trước khi phát triển."
+    },
+    {
+      "ma": "DM03",
+      "nhom": "UI/UX",
+      "hang_muc": "Thiết kế giao diện màn hình chính",
+      "don_vi_tinh": "Màn hình",
+      "gia_co_ban": 900000,
+      "gia_tieu_chuan": 1500000,
+      "gia_nang_cao": 3000000,
+      "mo_ta": "Thiết kế dashboard, danh sách, form nhập liệu và màn hình chi tiết.",
+      "goi_y": "Dùng cho hệ thống cần giao diện rõ ràng, dễ dùng."
+    },
+    {
+      "ma": "DM04",
+      "nhom": "Web App",
+      "hang_muc": "Đăng nhập và phân quyền",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 8000000,
+      "gia_tieu_chuan": 22000000,
+      "gia_nang_cao": 50000000,
+      "mo_ta": "Tài khoản người dùng, đăng nhập, vai trò admin/quản lý/nhân viên.",
+      "goi_y": "Dùng cho hệ thống nội bộ có nhiều vai trò người dùng."
+    },
+    {
+      "ma": "DM05",
+      "nhom": "Web App",
+      "hang_muc": "Dashboard tổng quan",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 10000000,
+      "gia_tieu_chuan": 28000000,
+      "gia_nang_cao": 70000000,
+      "mo_ta": "KPI, biểu đồ, bộ lọc thời gian và số liệu tổng quan.",
+      "goi_y": "Dùng khi cần màn hình quản trị tổng quan."
+    },
+    {
+      "ma": "DM06",
+      "nhom": "Web App",
+      "hang_muc": "CRM mini quản lý khách hàng",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 25000000,
+      "gia_tieu_chuan": 55000000,
+      "gia_nang_cao": 120000000,
+      "mo_ta": "Quản lý lead, khách hàng, lịch sử chăm sóc, phân nhóm và tìm kiếm.",
+      "goi_y": "Dùng cho đội sale hoặc chăm sóc khách hàng."
+    },
+    {
+      "ma": "DM07",
+      "nhom": "Web App",
+      "hang_muc": "Quản lý báo giá/hợp đồng",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 18000000,
+      "gia_tieu_chuan": 42000000,
+      "gia_nang_cao": 90000000,
+      "mo_ta": "Tạo báo giá, xuất Excel, theo dõi trạng thái và duyệt nội bộ.",
+      "goi_y": "Dùng cho quy trình bán hàng cần báo giá hoặc hợp đồng."
+    },
+    {
+      "ma": "DM08",
+      "nhom": "Web App",
+      "hang_muc": "Quản lý đơn hàng",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 25000000,
+      "gia_tieu_chuan": 65000000,
+      "gia_nang_cao": 150000000,
+      "mo_ta": "Theo dõi đơn hàng, trạng thái xử lý, thanh toán và vận chuyển.",
+      "goi_y": "Dùng cho hệ thống bán hàng có quy trình đơn hàng."
+    },
+    {
+      "ma": "DM09",
+      "nhom": "Web App",
+      "hang_muc": "Quản lý kho",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 30000000,
+      "gia_tieu_chuan": 75000000,
+      "gia_nang_cao": 180000000,
+      "mo_ta": "Nhập kho, xuất kho, tồn kho, mã hàng và báo cáo tồn.",
+      "goi_y": "Dùng cho doanh nghiệp cần kiểm soát hàng hóa."
+    },
+    {
+      "ma": "DM10",
+      "nhom": "Web App",
+      "hang_muc": "Quản lý công việc và tiến độ",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 18000000,
+      "gia_tieu_chuan": 38000000,
+      "gia_nang_cao": 80000000,
+      "mo_ta": "Giao việc, deadline, trạng thái xử lý và bình luận nội bộ.",
+      "goi_y": "Dùng cho đội vận hành cần theo dõi tiến độ."
+    },
+    {
+      "ma": "DM11",
+      "nhom": "Báo cáo",
+      "hang_muc": "Báo cáo và xuất Excel",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 8000000,
+      "gia_tieu_chuan": 26000000,
+      "gia_nang_cao": 60000000,
+      "mo_ta": "Báo cáo quản trị, bộ lọc và xuất file theo mẫu.",
+      "goi_y": "Dùng cho hầu hết hệ thống nội bộ."
+    },
+    {
+      "ma": "DM12",
+      "nhom": "Website",
+      "hang_muc": "Landing page bán hàng",
+      "don_vi_tinh": "Trang",
+      "gia_co_ban": 5000000,
+      "gia_tieu_chuan": 12000000,
+      "gia_nang_cao": 30000000,
+      "mo_ta": "Một trang giới thiệu sản phẩm, khóa học hoặc chiến dịch bán hàng.",
+      "goi_y": "Dùng khi cần ra trang nhanh để bán hàng."
+    },
+    {
+      "ma": "DM13",
+      "nhom": "Website",
+      "hang_muc": "Website công ty",
+      "don_vi_tinh": "Gói",
+      "gia_co_ban": 15000000,
+      "gia_tieu_chuan": 35000000,
+      "gia_nang_cao": 70000000,
+      "mo_ta": "Website giới thiệu, dịch vụ, tin tức, liên hệ và quản trị nội dung.",
+      "goi_y": "Dùng cho doanh nghiệp cần website giới thiệu chuyên nghiệp."
+    },
+    {
+      "ma": "DM14",
+      "nhom": "Tích hợp",
+      "hang_muc": "Kết nối Google Sheet/Excel",
+      "don_vi_tinh": "Tích hợp",
+      "gia_co_ban": 5000000,
+      "gia_tieu_chuan": 15000000,
+      "gia_nang_cao": 35000000,
+      "mo_ta": "Nhập/xuất hoặc đồng bộ dữ liệu với Google Sheet/Excel.",
+      "goi_y": "Dùng cho bài toán tự động hóa văn phòng."
+    },
+    {
+      "ma": "DM15",
+      "nhom": "Tích hợp",
+      "hang_muc": "Gửi email/Zalo thông báo",
+      "don_vi_tinh": "Tích hợp",
+      "gia_co_ban": 6000000,
+      "gia_tieu_chuan": 18000000,
+      "gia_nang_cao": 45000000,
+      "mo_ta": "Gửi thông báo tự động theo sự kiện hoặc theo lịch.",
+      "goi_y": "Dùng khi cần nhắc hạn, gửi báo cáo hoặc thông báo trạng thái."
+    },
+    {
+      "ma": "DM16",
+      "nhom": "Tích hợp",
+      "hang_muc": "Kết nối phần mềm kế toán/ERP",
+      "don_vi_tinh": "Tích hợp",
+      "gia_co_ban": 20000000,
+      "gia_tieu_chuan": 60000000,
+      "gia_nang_cao": 180000000,
+      "mo_ta": "Đồng bộ dữ liệu với MISA, KiotViet, Sapo, Odoo hoặc hệ thống ERP.",
+      "goi_y": "Dùng khi dự án có hệ thống bên thứ ba."
+    },
+    {
+      "ma": "DM17",
+      "nhom": "AI/Automation",
+      "hang_muc": "Chatbot nội bộ hỏi đáp tài liệu",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 25000000,
+      "gia_tieu_chuan": 70000000,
+      "gia_nang_cao": 180000000,
+      "mo_ta": "Chatbot hỏi đáp trên tài liệu nội bộ, có log hội thoại cơ bản.",
+      "goi_y": "Dùng cho doanh nghiệp có tài liệu PDF/Word cần tra cứu nhanh."
+    },
+    {
+      "ma": "DM18",
+      "nhom": "AI/Automation",
+      "hang_muc": "OCR hóa đơn/chứng từ",
+      "don_vi_tinh": "Module",
+      "gia_co_ban": 30000000,
+      "gia_tieu_chuan": 90000000,
+      "gia_nang_cao": 250000000,
+      "mo_ta": "Đọc thông tin từ ảnh hoặc PDF hóa đơn/chứng từ và xuất dữ liệu.",
+      "goi_y": "Dùng khi cần số hóa chứng từ."
+    },
+    {
+      "ma": "DM19",
+      "nhom": "AI/Automation",
+      "hang_muc": "Tự động hóa báo cáo định kỳ",
+      "don_vi_tinh": "Gói",
+      "gia_co_ban": 8000000,
+      "gia_tieu_chuan": 25000000,
+      "gia_nang_cao": 80000000,
+      "mo_ta": "Lấy dữ liệu, xử lý Excel và gửi báo cáo theo lịch.",
+      "goi_y": "Dùng cho báo cáo ngày/tuần/tháng."
+    },
+    {
+      "ma": "DM20",
+      "nhom": "Hạ tầng",
+      "hang_muc": "Triển khai cloud/server/domain",
+      "don_vi_tinh": "Gói",
+      "gia_co_ban": 5000000,
+      "gia_tieu_chuan": 12000000,
+      "gia_nang_cao": 30000000,
+      "mo_ta": "Đưa hệ thống lên server, cấu hình SSL, database và backup cơ bản.",
+      "goi_y": "Dùng khi cần bàn giao hệ thống chạy thật."
+    },
+    {
+      "ma": "DM21",
+      "nhom": "Vận hành",
+      "hang_muc": "Đào tạo và bàn giao",
+      "don_vi_tinh": "Buổi",
+      "gia_co_ban": 2000000,
+      "gia_tieu_chuan": 5000000,
+      "gia_nang_cao": 12000000,
+      "mo_ta": "Hướng dẫn sử dụng, tài liệu hoặc video ngắn để bàn giao.",
+      "goi_y": "Dùng cho mọi dự án cần chuyển giao cho người dùng."
+    }
+  ],
+  "nhu_cau_mau": [
+    {
+      "ma": "NC01",
+      "nhu_cau": "Phần mềm quản lý bán hàng nội bộ cho đội sale nhỏ",
+      "muc_gia": "tiêu chuẩn",
+      "hang_muc": [
+        "DM01",
+        "DM02",
+        "DM04",
+        "DM05",
+        "DM06",
+        "DM07",
+        "DM11",
+        "DM20",
+        "DM21"
+      ],
+      "ghi_chu": "Tự giả định có 5-30 người dùng, ưu tiên web app nội bộ."
+    },
+    {
+      "ma": "NC02",
+      "nhu_cau": "Website công ty có giới thiệu, dịch vụ, tin tức và form liên hệ",
+      "muc_gia": "tiêu chuẩn",
+      "hang_muc": [
+        "DM03",
+        "DM13",
+        "DM20",
+        "DM21"
+      ],
+      "ghi_chu": "Tự giả định website 5-10 trang, có quản trị nội dung cơ bản."
+    },
+    {
+      "ma": "NC03",
+      "nhu_cau": "Phần mềm quản lý kho đơn giản",
+      "muc_gia": "tiêu chuẩn",
+      "hang_muc": [
+        "DM01",
+        "DM02",
+        "DM04",
+        "DM09",
+        "DM11",
+        "DM20",
+        "DM21"
+      ],
+      "ghi_chu": "Có nhập kho, xuất kho, tồn kho và báo cáo Excel."
+    },
+    {
+      "ma": "NC04",
+      "nhu_cau": "Tự động lấy dữ liệu Google Sheet và gửi báo cáo email định kỳ",
+      "muc_gia": "tiêu chuẩn",
+      "hang_muc": [
+        "DM14",
+        "DM15",
+        "DM19",
+        "DM21"
+      ],
+      "ghi_chu": "Tự giả định báo cáo ngày/tuần, dữ liệu đã có sẵn trong sheet."
+    },
+    {
+      "ma": "NC05",
+      "nhu_cau": "Chatbot nội bộ hỏi đáp tài liệu công ty",
+      "muc_gia": "tiêu chuẩn",
+      "hang_muc": [
+        "DM01",
+        "DM02",
+        "DM17",
+        "DM20",
+        "DM21"
+      ],
+      "ghi_chu": "Tự giả định tài liệu PDF/Word có sẵn, chưa tính fine-tune riêng."
+    }
+  ],
+  "thanh_toan": [
+    {
+      "dot": "Đợt 1",
+      "ty_le": 0.4,
+      "noi_dung": "Khởi động dự án, chốt phạm vi và thiết kế."
+    },
+    {
+      "dot": "Đợt 2",
+      "ty_le": 0.4,
+      "noi_dung": "Hoàn thành bản chạy thử/UAT."
+    },
+    {
+      "dot": "Đợt 3",
+      "ty_le": 0.2,
+      "noi_dung": "Nghiệm thu, bàn giao và đào tạo."
+    }
+  ],
+  "dieu_khoan": [
+    "Báo giá được lập theo định mức demo, dùng để minh họa cách AI tạo báo giá từ dữ liệu có sẵn.",
+    "Chi phí chưa bao gồm server, domain, SMS/Zalo, email, tài khoản API bên thứ ba hoặc license phần mềm ngoài.",
+    "Nếu phát sinh hạng mục ngoài phạm vi đã chọn, hai bên sẽ thống nhất phụ lục hoặc báo giá bổ sung.",
+    "Bảo hành lỗi kỹ thuật trong phạm vi đã nghiệm thu: 45 ngày kể từ ngày bàn giao."
+  ]
+}
